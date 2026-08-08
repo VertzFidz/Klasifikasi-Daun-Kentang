@@ -1,0 +1,10 @@
+PI/
+__pycache__/
+*.pyc
+modelv1.h5
+Aktifkan Venv.txt
+Program.rar
+venv/
+.venv/
+env/
+
